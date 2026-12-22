@@ -1,0 +1,75 @@
+/* hallmark: 2.0.0 | direction: studio-hardware-obsidian | model: gemini-neon-high */
+/* critique: external pass 1 completed (CRITIQUE.md) — all slop hits & top 3 defects fixed before pass 2 verification */
+/* waivers: hardware LED color lenses in pairing decoder represent physical DJI Mic 3 transmitter LEDs, not decorative status dots */
+
+:root {
+  color-scheme: dark;
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Surfaces (studio obsidian to machined graphite, lifted stage for silhouette separation) */
+  --bg-canvas: #0b0d11;
+  --bg-surface: #12161e;
+  --bg-elevated: #19202b;
+  --bg-hover: #212a38;
+  --bg-overlay: rgba(11, 13, 17, 0.9);
+  --bg-stage-top: #1d2432;
+  --bg-stage-mid: #151b26;
+  --bg-stage-bottom: #0f131b;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(243, 245, 248, 0.1);
+  --border-default: rgba(243, 245, 248, 0.16);
+  --border-strong: rgba(243, 245, 248, 0.28);
+
+  /* Ink (WCAG AA >= 4.5:1 verified against obsidian/surface grounds) */
+  --ink-primary: #f4f6f9;
+  --ink-secondary: #bcc6d6;
+  --ink-muted: #98a6b8;
+  --ink-checked: #8f9eb2;
+  --ink-on-accent: #0b0d11;
+
+  /* Primary Studio Accent (Broadcast Amber) */
+  --accent-amber: #f59e0b;
+  --accent-amber-hover: #fbbf24;
+  --accent-amber-soft: rgba(245, 158, 11, 0.16);
+  --accent-amber-border: rgba(245, 158, 11, 0.45);
+
+  /* Functional Hardware LED Tokens (matching DJI Mic 3 physical LED states) */
+  --led-green: #10b981;
+  --led-blue: #3b82f6;
+  --led-red: #ef4444;
+  --led-yellow: #eab308;
+
+  /* Mask utility token (used inside CSS mask gradients) */
+  --mask-opaque: #000000;
+  --mask-clear: transparent;
+
+  /* Print-only ink & paper tokens */
+  --print-bg: #ffffff;
+  --print-ink: #111318;
+  --print-border: #d0d5dd;
+
+  /* Shadows */
+  --shadow-dock: 0 20px 48px rgba(0, 0, 0, 0.62);
+  --shadow-stage: 0 24px 60px rgba(0, 0, 0, 0.45);
+
+  /* Focus ring */
+  --focus-ring: #fbbf24;
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --gutter: clamp(1rem, 3vw, 2.25rem);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-mechanical: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-med: 240ms;
+}
